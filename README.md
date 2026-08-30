@@ -1,3 +1,5 @@
+
+
 # 100_days_of_CUDA
 Challenging myself to learn CUDA (Basics ⇾ Intermediate) these 100 days. 
 
@@ -32,7 +34,7 @@ My learning resources:
   <tbody>
     <tr>
       <td>Day 01</td>
-      <td>History, applications, setup, and first Hello World CUDA program. Covers initial CUDA installation and running a basic kernel.</td>
+      <td>History, applications, setup, and first Hello World CUDA program. Covers CUDA Toolkit installation and running a basic kernel.</td>
       <td><a href="./Day_01/index.md">index.md</a></td>
     </tr>
     <tr>
@@ -561,4 +563,3 @@ My learning resources:
 </div>
 
 ---
-
